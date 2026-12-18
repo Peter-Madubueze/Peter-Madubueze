@@ -1,12 +1,29 @@
-- 👋 Hi, I’m @Peter-Madubueze
-- 👀 I’m interested in Tech particularly cloud computing
-- 🌱 I’m currently learning devops
-- 💞️ I’m looking to collaborate on devops projects
-- 📫 You can reach me via my email dubemmadubueze@gmail.com
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: I love Art and I can make a portrait of you
+# Peter Madubueze
 
-<!---
-Peter-Madubueze/Peter-Madubueze is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Cloud Solutions Architect at Raccoon Technologies, which I founded. I work on AI strategy, AI product management, cloud architecture, and serverless systems.
+
+I design and ship practical systems on cloud platforms such as AWS, with a focus on Terraform, Python, serverless architectures, cloud security, and applied GenAI / RAG.
+
+## Ventures
+
+- **[CPP Mastermind](https://cppmastermind.com)** — AI-assisted exam-prep platform with 3,000+ registered users.
+- **[ApexQuant Online](https://apexquant.online)** — AI market-analysis platform.
+
+## Featured work
+
+- **[Portfolio](https://peter-madubueze.github.io)** — Selected projects, background, and contact details.
+- **[aws-terraform-project](https://github.com/Peter-Madubueze/aws-terraform-project)** — Terraform starter for a 3-tier AWS architecture.
+- **[serverless-web-scraping](https://github.com/Peter-Madubueze/serverless-web-scraping)** — Serverless Python Lambda web scraper with SAM and tests.
+- **[genai-rag-demo](https://github.com/Peter-Madubueze/genai-rag-demo)** — Python RAG demo with a web interface.
+- **[cloud-security-monitoring-dashboard](https://github.com/Peter-Madubueze/cloud-security-monitoring-dashboard)** — AWS defensive security checks for public S3 buckets and open security groups.
+
+## Certifications
+
+- AWS AI Business Strategist
+- AWS Solutions Architect – Associate
+- AWS Cloud Practitioner
+- Professional Scrum Product Owner I (PSPO I)
+
+## Focus areas
+
+Cloud platforms such as AWS · Terraform · Python · Serverless architectures · Cloud security · Applied GenAI / RAG systems
